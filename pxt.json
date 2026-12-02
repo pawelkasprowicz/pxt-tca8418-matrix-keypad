@@ -1,6 +1,7 @@
 {
     "name": "pxt-tca8418-matrix-keypad",
-    "description": "",
+    "version": "0.0.1",
+    "description": "TCA8418 I2C matrix keypad for micro:bit V2",
     "dependencies": {
         "core": "*",
         "radio": "*",
@@ -9,7 +10,8 @@
     "files": [
         "main.blocks",
         "main.ts",
-        "README.md"
+        "README.md",
+        "tca8418.ts"
     ],
     "testFiles": [
         "test.ts"
